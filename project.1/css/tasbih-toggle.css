@@ -1,0 +1,262 @@
+/* ========================================
+   Tasbih Toggle Widget Styles
+   ======================================== */
+
+.tasbih-widget {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 998;
+    font-family: 'Cairo', sans-serif;
+}
+
+.tasbih-toggle-btn {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--accent-gold), var(--accent-orange));
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    box-shadow: 0 5px 25px rgba(255, 181, 77, 0.4);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tasbih-toggle-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 35px rgba(255, 181, 77, 0.6);
+}
+
+/* Closed state - show only toggle button */
+.tasbih-closed .tasbih-content {
+    display: none;
+}
+
+/* Open state */
+.tasbih-content {
+    position: absolute;
+    bottom: 80px;
+    right: 0;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 24px;
+    padding: 25px;
+    min-width: 200px;
+    text-align: center;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    box-shadow: 0 10px 40px var(--shadow-color);
+    animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Progress Ring */
+.tasbih-progress-ring {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 15px;
+}
+
+.tasbih-progress-ring svg {
+    transform: rotate(-90deg);
+    width: 100px;
+    height: 100px;
+}
+
+.tasbih-progress-ring circle {
+    fill: none;
+    stroke-width: 8;
+    stroke-linecap: round;
+}
+
+.tasbih-progress-ring .bg {
+    stroke: var(--card-border);
+}
+
+.tasbih-progress-ring .progress {
+    stroke: var(--accent-gold);
+    stroke-dasharray: 251.2;
+    stroke-dashoffset: 251.2;
+    transition: stroke-dashoffset 0.3s ease;
+    filter: drop-shadow(0 0 5px var(--accent-gold));
+}
+
+.tasbih-count-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.tasbih-count {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--accent-gold);
+    text-shadow: 0 0 20px rgba(255, 181, 77, 0.5);
+    transition: all 0.2s ease;
+}
+
+.tasbih-count.glow {
+    text-shadow: 0 0 30px rgba(255, 181, 77, 0.8);
+    transform: scale(1.1);
+}
+
+/* Dhikr Select */
+.tasbih-dhikr-select {
+    width: 100%;
+    padding: 10px;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 10px;
+    color: var(--text-primary);
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    cursor: pointer;
+    font-family: 'Cairo', sans-serif;
+}
+
+.tasbih-dhikr-select:focus {
+    outline: none;
+    border-color: var(--accent-gold);
+}
+
+/* Label */
+.tasbih-label {
+    font-size: 1rem;
+    color: var(--text-primary);
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+/* Target buttons */
+.tasbih-target {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.tasbih-target-btn {
+    padding: 6px 12px;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: 'Cairo', sans-serif;
+}
+
+.tasbih-target-btn:hover,
+.tasbih-target-btn.active {
+    background: var(--accent-gold);
+    color: white;
+    border-color: var(--accent-gold);
+}
+
+/* Main Tasbih Button */
+.tasbih-btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, var(--accent-gold), var(--accent-orange));
+    border: none;
+    border-radius: 16px;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Cairo', sans-serif;
+    box-shadow: 0 5px 20px rgba(255, 181, 77, 0.3);
+}
+
+.tasbih-btn:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 30px rgba(255, 181, 77, 0.5);
+}
+
+.tasbih-btn:active {
+    transform: scale(0.97);
+}
+
+/* Reset Button */
+.tasbih-reset {
+    margin-top: 12px;
+    background: transparent;
+    border: 1px solid rgba(255, 100, 100, 0.3);
+    color: #ff6b6b;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: 'Cairo', sans-serif;
+}
+
+.tasbih-reset:hover {
+    background: rgba(255, 100, 100, 0.1);
+    border-color: rgba(255, 100, 100, 0.5);
+}
+
+/* Goal reached animation */
+.tasbih-widget.goal-reached {
+    animation: goalCelebrate 0.5s ease;
+}
+
+.goal-reached .tasbih-progress-ring .progress {
+    stroke: var(--accent-green);
+    filter: drop-shadow(0 0 10px var(--accent-green));
+}
+
+@keyframes goalCelebrate {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .tasbih-widget {
+        bottom: 20px;
+        right: 20px;
+    }
+    
+    .tasbih-toggle-btn {
+        width: 60px;
+        height: 60px;
+        font-size: 1.8rem;
+    }
+    
+    .tasbih-content {
+        min-width: 180px;
+        padding: 20px;
+    }
+    
+    .tasbih-progress-ring {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .tasbih-progress-ring svg {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .tasbih-count {
+        font-size: 2rem;
+    }
+}

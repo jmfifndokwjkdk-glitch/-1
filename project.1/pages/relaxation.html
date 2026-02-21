@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الراحة النفسية - بركة</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">
+                <svg viewBox="0 0 100 100" fill="none">
+                    <path d="M50 10 L85 45 L80 45 L80 80 L20 80 L20 45 L15 45 Z" fill="currentColor" opacity="0.3"/>
+                    <path d="M30 45 Q30 25 50 20 Q70 25 70 45" fill="currentColor"/>
+                    <path d="M35 42 Q35 28 50 24 Q65 28 65 42" fill="white" opacity="0.5"/>
+                    <rect x="18" y="45" width="6" height="35" rx="2" fill="currentColor"/>
+                    <circle cx="21" cy="42" r="5" fill="currentColor"/>
+                    <rect x="76" y="45" width="6" height="35" rx="2" fill="currentColor"/>
+                    <circle cx="79" cy="42" r="5" fill="currentColor"/>
+                    <path d="M55 20 Q60 15 65 20 Q60 25 55 20" fill="#FFD54F"/>
+                </svg>
+                بركة
+            </a>
+            <div class="nav-menu">
+                <button class="nav-dropdown-btn" onclick="toggleDropdown()">
+                    الأقسام
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </button>
+                <div class="nav-dropdown" id="navDropdown">
+                    <a href="morning.html" class="nav-dropdown-item">
+                        <span class="icon">☀️</span> أذكار الصباح
+                    </a>
+                    <a href="evening.html" class="nav-dropdown-item">
+                        <span class="icon">🌙</span> أذكار المساء
+                    </a>
+                    <a href="istighfar.html" class="nav-dropdown-item">
+                        <span class="icon">🧿</span> دعاء استغفار
+                    </a>
+                    <a href="travel.html" class="nav-dropdown-item">
+                        <span class="icon">📖</span> دعاء الدراسة والنجاح
+                    </a>
+                    <a href="need.html" class="nav-dropdown-item">
+                        <span class="icon">🤲</span> دعاء تيسير الأمور
+                    </a>
+                    <a href="rizq.html" class="nav-dropdown-item">
+                        <span class="icon">🌾</span> أدعية الرزق
+                    </a>
+                    <a href="healing.html" class="nav-dropdown-item">
+                        <span class="icon">💚</span> دعاء الشفاء
+                    </a>
+                    <a href="sleep.html" class="nav-dropdown-item">
+                        <span class="icon">😴</span> أدعية النوم
+                    </a>
+                    <a href="family.html" class="nav-dropdown-item">
+                        <span class="icon">🏠</span> الأهل والعلاقات
+                    </a>
+                    <a href="relaxation.html" class="nav-dropdown-item">
+                        <span class="icon">🌸</span> الراحة النفسية
+                    </a>
+                    <a href="dhikr.html" class="nav-dropdown-item">
+                        <span class="icon">⭐</span> ذكر
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="page-header">
+                <h1 class="page-title" id="pageTitle">الراحة النفسية</h1>
+                <p class="page-subtitle">50 دعاء للراحة النفسية والسلام الداخلي</p>
+            </div>
+
+            <div class="search-container">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="M21 21l-4.35-4.35"></path>
+                </svg>
+                <input type="text" class="search-input" id="searchInput" placeholder="ابحث في الأدعية...">
+            </div>
+
+            <div class="prayers-grid" id="prayersContainer"></div>
+            <div class="pagination" id="paginationContainer"></div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>🌙 بركة - موقع الأقوال الملهمة |Made with <span>❤️</span></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

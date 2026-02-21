@@ -1,0 +1,388 @@
+/* ========================================
+   Responsive Styles - Mobile First
+   Baraka (بركة) - Ramadan Prayers Website
+   ======================================== */
+
+/* Extra small devices (phones, 320px - 479px) */
+@media (max-width: 479px) {
+    /* Body & Base */
+    body {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+    
+    /* Navbar */
+    .navbar {
+        padding: 0 10px;
+    }
+    
+    .nav-container {
+        height: 60px;
+    }
+    
+    .nav-logo {
+        font-size: 1.4rem;
+    }
+    
+    .nav-logo svg {
+        width: 24px;
+        height: 24px;
+    }
+    
+    .nav-dropdown-btn {
+        padding: 8px 14px;
+        font-size: 0.9rem;
+    }
+    
+    .nav-dropdown {
+        min-width: 220px;
+        right: -10px;
+    }
+    
+    .nav-dropdown-item {
+        padding: 12px 16px;
+        font-size: 0.85rem;
+    }
+    
+    /* Landing Page */
+    .landing-hero {
+        padding: 40px 15px;
+    }
+    
+    .landing-title {
+        font-size: 2rem;
+    }
+    
+    .landing-subtitle {
+        font-size: 1rem;
+    }
+    
+    /* Categories Grid */
+    .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+    
+    .category-card {
+        padding: 20px 12px;
+    }
+    
+    .category-icon {
+        font-size: 2rem;
+        margin-bottom: 10px;
+    }
+    
+    .category-svg {
+        width: 36px;
+        height: 36px;
+    }
+    
+    .category-name {
+        font-size: 0.9rem;
+    }
+    
+    .category-description {
+        font-size: 0.7rem;
+    }
+    
+    /* Prayer Cards */
+    .prayers-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    
+    .prayer-card {
+        padding: 20px 16px;
+        border-radius: 16px;
+    }
+    
+    .prayer-number {
+        top: 10px;
+        left: 10px;
+        width: 28px;
+        height: 28px;
+        font-size: 0.75rem;
+    }
+    
+    .prayer-text {
+        font-size: 0.95rem;
+        line-height: 1.7;
+        padding-top: 15px;
+    }
+    
+    .copy-btn {
+        padding: 10px 16px;
+        font-size: 0.85rem;
+    }
+    
+    /* Prayer of the Day */
+    .prayer-of-day {
+        padding: 20px 15px;
+        border-radius: 16px;
+        margin-bottom: 30px;
+    }
+    
+    .prayer-of-day::before {
+        font-size: 1.8rem;
+        top: 10px;
+        left: 15px;
+    }
+    
+    .prayer-of-day-label {
+        font-size: 0.85rem;
+        letter-spacing: 2px;
+        margin-bottom: 15px;
+    }
+    
+    .prayer-of-day-text {
+        font-size: 1rem;
+        line-height: 1.8;
+    }
+    
+    .prayer-of-day .copy-btn {
+        padding: 10px 20px;
+        font-size: 0.85rem;
+    }
+    
+    /* Search */
+    .search-container {
+        margin-bottom: 25px;
+    }
+    
+    .search-input {
+        padding: 14px 18px 14px 45px;
+        font-size: 0.9rem;
+        border-radius: 12px;
+    }
+    
+    .search-icon {
+        width: 18px;
+        height: 18px;
+        left: 15px;
+    }
+    
+    /* Page Header */
+    .page-header {
+        margin-bottom: 30px;
+    }
+    
+    .page-title {
+        font-size: 1.5rem;
+    }
+    
+    .page-subtitle {
+        font-size: 0.9rem;
+    }
+    
+    /* Pagination */
+    .pagination {
+        margin-top: 30px;
+        gap: 6px;
+    }
+    
+    .pagination-btn {
+        width: 36px;
+        height: 36px;
+        font-size: 0.85rem;
+    }
+    
+    /* Theme Toggle */
+    .theme-toggle {
+        bottom: 15px;
+        left: 15px;
+        width: 44px;
+        height: 44px;
+    }
+    
+    .theme-toggle svg {
+        width: 20px;
+        height: 20px;
+    }
+    
+    /* Tasbih Widget */
+    .tasbih-widget {
+        bottom: 15px;
+        right: 15px;
+        padding: 12px;
+        min-width: 140px;
+        border-radius: 20px;
+    }
+    
+    .tasbih-toggle-btn {
+        width: 36px;
+        height: 36px;
+        font-size: 1.1rem;
+    }
+    
+    .tasbih-progress-ring {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .tasbih-progress-ring svg {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .tasbih-count {
+        font-size: 1.8rem;
+    }
+    
+    .tasbih-label {
+        font-size: 0.8rem;
+    }
+    
+    .tasbih-btn {
+        padding: 12px;
+        font-size: 1rem;
+    }
+    
+    .tasbih-target {
+        gap: 5px;
+    }
+    
+    .tasbih-target-btn {
+        padding: 5px 8px;
+        font-size: 0.7rem;
+    }
+    
+    .tasbih-dhikr-select {
+        padding: 8px;
+        font-size: 0.8rem;
+    }
+    
+    .tasbih-reset {
+        padding: 8px 12px;
+        font-size: 0.75rem;
+    }
+    
+    /* Sound Toggle */
+    .sound-toggle {
+        bottom: 15px;
+        left: 70px;
+        width: 38px;
+        height: 38px;
+    }
+    
+    /* Footer */
+    .footer {
+        padding: 20px 15px;
+        font-size: 0.8rem;
+        margin-top: 40px;
+    }
+    
+    /* Main Content */
+    .main-content {
+        padding-top: 80px;
+        padding-bottom: 40px;
+    }
+    
+    .container {
+        padding: 0 15px;
+    }
+}
+
+/* Small devices (phones, 480px - 639px) */
+@media (min-width: 480px) and (max-width: 639px) {
+    .landing-title {
+        font-size: 2.2rem;
+    }
+    
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .prayer-card {
+        padding: 22px 18px;
+    }
+    
+    .tasbih-widget {
+        min-width: 160px;
+    }
+}
+
+/* Medium devices (tablets, 640px - 767px) */
+@media (min-width: 640px) and (max-width: 767px) {
+    .categories-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .prayers-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Large tablets and small laptops (768px - 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .categories-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* Smooth touch interactions for tablets */
+@media (min-width: 768px) {
+    .categories-grid {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+    /* Larger touch targets for touch devices */
+    .nav-dropdown-btn {
+        padding: 14px 20px;
+    }
+    
+    .copy-btn, .share-btn {
+        min-height: 48px;
+    }
+    
+    .pagination-btn {
+        min-width: 48px;
+        min-height: 48px;
+    }
+    
+    .tasbih-btn {
+        min-height: 56px;
+    }
+    
+    /* Remove hover transform effects on touch devices */
+    .prayer-card:hover {
+        transform: none;
+    }
+    
+    .category-card:hover {
+        transform: none;
+    }
+    
+    /* Add active states for touch feedback */
+    .copy-btn:active,
+    .share-btn:active,
+    .tasbih-btn:active {
+        transform: scale(0.95);
+    }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    :root {
+        --card-border: rgba(255, 255, 255, 0.3);
+        --text-secondary: #c0c0c0;
+    }
+    
+    .prayer-card,
+    .category-card {
+        border-width: 2px;
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
